@@ -1,0 +1,18 @@
+# Virtual environments (at any depth inside ML/)
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+# Python bytecode & build/test artifacts
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/*.egg-info/
+**/dist/
+**/build/
+**/.pytest_cache/
+**/.ruff_cache/
+
+# OS & editor clutter
+.DS_Store
